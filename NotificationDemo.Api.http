@@ -1,0 +1,6 @@
+@NotificationDemo.Api_HostAddress = http://localhost:5223
+
+GET {{NotificationDemo.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
